@@ -6,7 +6,7 @@ import ClientProviders from '@/components/ClientProviders';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'VESON - Fashion for ALL, Every Day',
+  title: 'KM - Fashion for ALL, Every Day',
   description: 'Premium fashion and accessories for modern lifestyle. Shop the latest trends and elevate your style.',
 };
 

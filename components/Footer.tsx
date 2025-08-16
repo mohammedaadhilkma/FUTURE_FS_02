@@ -45,9 +45,9 @@ export default function Footer() {
           >
             <div className="flex items-center space-x-2">
               <div className="w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center">
-                <span className="text-white font-bold text-sm">V</span>
+                <span className="text-white font-bold text-sm">K</span>
               </div>
-              <span className="text-2xl font-bold">VESON</span>
+              <span className="text-2xl font-bold">KM</span>
             </div>
             <p className="text-gray-300">
               Fashion for ALL, Every Day. Your premier destination for quality clothing and accessories.
@@ -120,7 +120,7 @@ export default function Footer() {
             <div className="space-y-3">
               <div className="flex items-center space-x-3">
                 <MapPin className="w-5 h-5 text-gray-400" />
-                <span className="text-gray-300">123 Fashion Street, NY 10001</span>
+                <span className="text-gray-300">123 Fashion Street</span>
               </div>
               <div className="flex items-center space-x-3">
                 <Phone className="w-5 h-5 text-gray-400" />
@@ -128,7 +128,7 @@ export default function Footer() {
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="w-5 h-5 text-gray-400" />
-                <span className="text-gray-300">hello@veson.com</span>
+                <span className="text-gray-300">hello@km.com</span>
               </div>
             </div>
           </motion.div>
@@ -144,7 +144,7 @@ export default function Footer() {
         >
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <p className="text-gray-400">
-              © 2024 VESON. All rights reserved.
+              © 2024 KM. All rights reserved.
             </p>
             <div className="flex space-x-6 text-sm">
               <button className="text-gray-400 hover:text-white">Privacy Policy</button>

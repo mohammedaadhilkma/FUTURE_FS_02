@@ -43,9 +43,9 @@ export default function Header() {
             whileHover={{ scale: 1.05 }}
           >
             <div className="w-8 h-8 bg-black rounded-full flex items-center justify-center">
-              <span className="text-white font-bold text-sm">V</span>
+              <span className="text-white font-bold text-sm">K</span>
             </div>
-            <span className="text-2xl font-bold text-black">VESON</span>
+            <span className="text-2xl font-bold text-black">KM</span>
           </motion.div>
 
           {/* Desktop Navigation */}
